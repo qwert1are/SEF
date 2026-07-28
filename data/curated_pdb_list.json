@@ -1,0 +1,1373 @@
+[
+  {
+    "pdb_id": "12AS",
+    "chain": "A",
+    "catalytic_residues": [
+      46,
+      100,
+      116,
+      235,
+      248,
+      251
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/12AS.pdb"
+  },
+  {
+    "pdb_id": "13PK",
+    "chain": "A",
+    "catalytic_residues": [
+      35,
+      215,
+      372,
+      395
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/13PK.pdb"
+  },
+  {
+    "pdb_id": "1A05",
+    "chain": "A",
+    "catalytic_residues": [
+      140,
+      190,
+      222,
+      246,
+      250
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A05.pdb"
+  },
+  {
+    "pdb_id": "1A0I",
+    "chain": "A",
+    "catalytic_residues": [
+      33,
+      237,
+      239
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A0I.pdb"
+  },
+  {
+    "pdb_id": "1A16",
+    "chain": "A",
+    "catalytic_residues": [
+      38,
+      243,
+      260,
+      271,
+      350,
+      354,
+      361,
+      383,
+      387,
+      404,
+      406
+    ],
+    "n_catalytic": 11,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A16.pdb"
+  },
+  {
+    "pdb_id": "1A26",
+    "chain": "A",
+    "catalytic_residues": [
+      251,
+      254,
+      335
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A26.pdb"
+  },
+  {
+    "pdb_id": "1A30",
+    "chain": "A",
+    "catalytic_residues": [
+      25,
+      26,
+      27
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A30.pdb"
+  },
+  {
+    "pdb_id": "1A41",
+    "chain": "A",
+    "catalytic_residues": [
+      50,
+      87,
+      143,
+      185,
+      194
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A41.pdb"
+  },
+  {
+    "pdb_id": "1A4I",
+    "chain": "A",
+    "catalytic_residues": [
+      49,
+      56,
+      100,
+      125
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A4I.pdb"
+  },
+  {
+    "pdb_id": "1A4L",
+    "chain": "A",
+    "catalytic_residues": [
+      12,
+      14,
+      211,
+      214,
+      235,
+      292
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A4L.pdb"
+  },
+  {
+    "pdb_id": "1A4S",
+    "chain": "A",
+    "catalytic_residues": [
+      166,
+      263,
+      297,
+      477
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A4S.pdb"
+  },
+  {
+    "pdb_id": "1A4Y",
+    "chain": "B",
+    "catalytic_residues": [
+      13,
+      40,
+      114
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A4Y.pdb"
+  },
+  {
+    "pdb_id": "1A50",
+    "chain": "A",
+    "catalytic_residues": [
+      49,
+      60,
+      86,
+      102,
+      108,
+      109,
+      173,
+      175,
+      183,
+      189,
+      231,
+      232,
+      233,
+      234,
+      235,
+      350,
+      376
+    ],
+    "n_catalytic": 17,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A50.pdb"
+  },
+  {
+    "pdb_id": "1A79",
+    "chain": "A",
+    "catalytic_residues": [
+      107,
+      117,
+      148
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A79.pdb"
+  },
+  {
+    "pdb_id": "1A7U",
+    "chain": "A",
+    "catalytic_residues": [
+      32,
+      98,
+      99,
+      228,
+      257
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A7U.pdb"
+  },
+  {
+    "pdb_id": "1A8H",
+    "chain": "A",
+    "catalytic_residues": [
+      19,
+      22,
+      127,
+      130,
+      144,
+      147,
+      297,
+      300
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A8H.pdb"
+  },
+  {
+    "pdb_id": "1A8Q",
+    "chain": "A",
+    "catalytic_residues": [
+      28,
+      94,
+      95,
+      223,
+      252
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A8Q.pdb"
+  },
+  {
+    "pdb_id": "1A95",
+    "chain": "A",
+    "catalytic_residues": [
+      88,
+      89,
+      92
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1A95.pdb"
+  },
+  {
+    "pdb_id": "1AA6",
+    "chain": "A",
+    "catalytic_residues": [
+      44,
+      140,
+      141,
+      333
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AA6.pdb"
+  },
+  {
+    "pdb_id": "1AAM",
+    "chain": "A",
+    "catalytic_residues": [
+      130,
+      211,
+      246
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AAM.pdb"
+  },
+  {
+    "pdb_id": "1AB4",
+    "chain": "A",
+    "catalytic_residues": [
+      3,
+      49,
+      93
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AB4.pdb"
+  },
+  {
+    "pdb_id": "1ADN",
+    "chain": "A",
+    "catalytic_residues": [
+      38,
+      42,
+      69,
+      72
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1ADN.pdb"
+  },
+  {
+    "pdb_id": "1AFR",
+    "chain": "A",
+    "catalytic_residues": [
+      44,
+      87,
+      125,
+      128,
+      178,
+      181,
+      210,
+      211,
+      214
+    ],
+    "n_catalytic": 9,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AFR.pdb"
+  },
+  {
+    "pdb_id": "1AFW",
+    "chain": "A",
+    "catalytic_residues": [
+      101,
+      351,
+      379,
+      381
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AFW.pdb"
+  },
+  {
+    "pdb_id": "1AGM",
+    "chain": "A",
+    "catalytic_residues": [
+      119,
+      175,
+      178,
+      179,
+      399
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AGM.pdb"
+  },
+  {
+    "pdb_id": "1AGY",
+    "chain": "A",
+    "catalytic_residues": [
+      28,
+      106,
+      107,
+      161,
+      174
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AGY.pdb"
+  },
+  {
+    "pdb_id": "1AH7",
+    "chain": "A",
+    "catalytic_residues": [
+      14,
+      55,
+      69,
+      118,
+      122,
+      128,
+      142,
+      146
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AH7.pdb"
+  },
+  {
+    "pdb_id": "1AHB",
+    "chain": "A",
+    "catalytic_residues": [
+      71,
+      160,
+      163
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AHB.pdb"
+  },
+  {
+    "pdb_id": "1AK0",
+    "chain": "A",
+    "catalytic_residues": [
+      1,
+      6,
+      45,
+      48,
+      60,
+      116,
+      120,
+      126,
+      149,
+      153
+    ],
+    "n_catalytic": 10,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AK0.pdb"
+  },
+  {
+    "pdb_id": "1AKO",
+    "chain": "A",
+    "catalytic_residues": [
+      7,
+      34,
+      151,
+      153,
+      229,
+      258,
+      259
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AKO.pdb"
+  },
+  {
+    "pdb_id": "1AL6",
+    "chain": "A",
+    "catalytic_residues": [
+      244,
+      274,
+      320,
+      329,
+      375
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AL6.pdb"
+  },
+  {
+    "pdb_id": "1ALK",
+    "chain": "A",
+    "catalytic_residues": [
+      51,
+      102,
+      153,
+      155,
+      166,
+      322,
+      327,
+      328,
+      331,
+      369,
+      370,
+      412
+    ],
+    "n_catalytic": 12,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1ALK.pdb"
+  },
+  {
+    "pdb_id": "1AM2",
+    "chain": "A",
+    "catalytic_residues": [
+      2,
+      54,
+      73,
+      75,
+      76,
+      183,
+      188,
+      197,
+      198,
+      199
+    ],
+    "n_catalytic": 10,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AM2.pdb"
+  },
+  {
+    "pdb_id": "1AM5",
+    "chain": "A",
+    "catalytic_residues": [
+      32,
+      35,
+      37,
+      39,
+      75,
+      214,
+      217
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AM5.pdb"
+  },
+  {
+    "pdb_id": "1AMO",
+    "chain": "A",
+    "catalytic_residues": [
+      394,
+      567,
+      612,
+      614
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AMO.pdb"
+  },
+  {
+    "pdb_id": "1AMY",
+    "chain": "A",
+    "catalytic_residues": [
+      179,
+      204,
+      289
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AMY.pdb"
+  },
+  {
+    "pdb_id": "1AOP",
+    "chain": "A",
+    "catalytic_residues": [
+      10,
+      80,
+      142,
+      144,
+      361,
+      367,
+      406,
+      410
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AOP.pdb"
+  },
+  {
+    "pdb_id": "1APX",
+    "chain": "A",
+    "catalytic_residues": [
+      37,
+      41,
+      162,
+      178,
+      207
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1APX.pdb"
+  },
+  {
+    "pdb_id": "1APY",
+    "chain": "A",
+    "catalytic_residues": [
+      1,
+      19,
+      29,
+      49,
+      52,
+      53
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1APY.pdb"
+  },
+  {
+    "pdb_id": "1AQ0",
+    "chain": "A",
+    "catalytic_residues": [
+      232,
+      280,
+      283,
+      288
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AQ0.pdb"
+  },
+  {
+    "pdb_id": "1AQ2",
+    "chain": "A",
+    "catalytic_residues": [
+      65,
+      213,
+      232,
+      250,
+      254,
+      255,
+      269,
+      333
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AQ2.pdb"
+  },
+  {
+    "pdb_id": "1AQL",
+    "chain": "A",
+    "catalytic_residues": [
+      107,
+      108,
+      194,
+      195,
+      320,
+      435
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AQL.pdb"
+  },
+  {
+    "pdb_id": "1AST",
+    "chain": "A",
+    "catalytic_residues": [
+      92,
+      93,
+      96,
+      102,
+      149
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AST.pdb"
+  },
+  {
+    "pdb_id": "1ASY",
+    "chain": "A",
+    "catalytic_residues": [
+      258,
+      260,
+      266,
+      267,
+      411,
+      414,
+      464
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1ASY.pdb"
+  },
+  {
+    "pdb_id": "1AT1",
+    "chain": "A",
+    "catalytic_residues": [
+      54,
+      55,
+      84,
+      105,
+      134
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AT1.pdb"
+  },
+  {
+    "pdb_id": "1AUG",
+    "chain": "A",
+    "catalytic_residues": [
+      81,
+      91,
+      144,
+      168
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AUG.pdb"
+  },
+  {
+    "pdb_id": "1AUI",
+    "chain": "A",
+    "catalytic_residues": [
+      90,
+      92,
+      118,
+      121,
+      122,
+      150,
+      151,
+      199,
+      254,
+      281
+    ],
+    "n_catalytic": 10,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AUI.pdb"
+  },
+  {
+    "pdb_id": "1AUK",
+    "chain": "A",
+    "catalytic_residues": [
+      11,
+      12,
+      51,
+      55,
+      105,
+      107,
+      132,
+      211,
+      263,
+      264,
+      284
+    ],
+    "n_catalytic": 11,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AUK.pdb"
+  },
+  {
+    "pdb_id": "1AUW",
+    "chain": "A",
+    "catalytic_residues": [
+      162,
+      283,
+      289,
+      296
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AUW.pdb"
+  },
+  {
+    "pdb_id": "1AVQ",
+    "chain": "A",
+    "catalytic_residues": [
+      95,
+      104,
+      111,
+      131,
+      132,
+      133
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AVQ.pdb"
+  },
+  {
+    "pdb_id": "1AW8",
+    "chain": "B",
+    "catalytic_residues": [
+      1,
+      9,
+      34
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AW8.pdb"
+  },
+  {
+    "pdb_id": "1AX4",
+    "chain": "A",
+    "catalytic_residues": [
+      72,
+      132,
+      133,
+      223,
+      225,
+      266,
+      458
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AX4.pdb"
+  },
+  {
+    "pdb_id": "1AY4",
+    "chain": "A",
+    "catalytic_residues": [
+      127,
+      208,
+      210,
+      243
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AY4.pdb"
+  },
+  {
+    "pdb_id": "1AZW",
+    "chain": "A",
+    "catalytic_residues": [
+      43,
+      110,
+      111,
+      266,
+      294
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AZW.pdb"
+  },
+  {
+    "pdb_id": "1AZY",
+    "chain": "A",
+    "catalytic_residues": [
+      83,
+      84,
+      85,
+      86,
+      123,
+      171,
+      186,
+      190,
+      191
+    ],
+    "n_catalytic": 9,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1AZY.pdb"
+  },
+  {
+    "pdb_id": "1B2M",
+    "chain": "A",
+    "catalytic_residues": [
+      38,
+      40,
+      58,
+      77,
+      92,
+      100
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B2M.pdb"
+  },
+  {
+    "pdb_id": "1B3R",
+    "chain": "A",
+    "catalytic_residues": [
+      54,
+      77,
+      82,
+      130,
+      155,
+      180,
+      185,
+      189,
+      190,
+      194,
+      300,
+      352,
+      360,
+      364
+    ],
+    "n_catalytic": 14,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B3R.pdb"
+  },
+  {
+    "pdb_id": "1B57",
+    "chain": "A",
+    "catalytic_residues": [
+      109,
+      110,
+      182,
+      226,
+      264,
+      286
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B57.pdb"
+  },
+  {
+    "pdb_id": "1B5D",
+    "chain": "A",
+    "catalytic_residues": [
+      60,
+      148,
+      179
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B5D.pdb"
+  },
+  {
+    "pdb_id": "1B65",
+    "chain": "A",
+    "catalytic_residues": [
+      146,
+      218,
+      250,
+      288,
+      289
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B65.pdb"
+  },
+  {
+    "pdb_id": "1B66",
+    "chain": "A",
+    "catalytic_residues": [
+      19,
+      38,
+      44,
+      46,
+      84,
+      85,
+      129
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B66.pdb"
+  },
+  {
+    "pdb_id": "1B6B",
+    "chain": "A",
+    "catalytic_residues": [
+      70,
+      84,
+      95,
+      97,
+      141
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B6B.pdb"
+  },
+  {
+    "pdb_id": "1B6G",
+    "chain": "A",
+    "catalytic_residues": [
+      124,
+      125,
+      175,
+      260,
+      289
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B6G.pdb"
+  },
+  {
+    "pdb_id": "1B6T",
+    "chain": "A",
+    "catalytic_residues": [
+      18,
+      42,
+      91,
+      129
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B6T.pdb"
+  },
+  {
+    "pdb_id": "1B73",
+    "chain": "A",
+    "catalytic_residues": [
+      7,
+      8,
+      70,
+      147,
+      178,
+      180
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B73.pdb"
+  },
+  {
+    "pdb_id": "1B7B",
+    "chain": "A",
+    "catalytic_residues": [
+      11,
+      12,
+      128,
+      209,
+      271
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B7B.pdb"
+  },
+  {
+    "pdb_id": "1B7Y",
+    "chain": "A",
+    "catalytic_residues": [
+      149,
+      178,
+      204,
+      218,
+      261,
+      314
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B7Y.pdb"
+  },
+  {
+    "pdb_id": "1B8F",
+    "chain": "A",
+    "catalytic_residues": [
+      53,
+      83,
+      193,
+      278,
+      281,
+      327,
+      412
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B8F.pdb"
+  },
+  {
+    "pdb_id": "1B8G",
+    "chain": "A",
+    "catalytic_residues": [
+      143,
+      228,
+      230,
+      271
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B8G.pdb"
+  },
+  {
+    "pdb_id": "1B93",
+    "chain": "A",
+    "catalytic_residues": [
+      19,
+      66,
+      71,
+      91,
+      98,
+      101,
+      107
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B93.pdb"
+  },
+  {
+    "pdb_id": "1B9H",
+    "chain": "A",
+    "catalytic_residues": [
+      88,
+      159,
+      162,
+      185,
+      188,
+      219,
+      226,
+      236
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1B9H.pdb"
+  },
+  {
+    "pdb_id": "1BA3",
+    "chain": "A",
+    "catalytic_residues": [
+      218,
+      245,
+      343,
+      443,
+      529
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BA3.pdb"
+  },
+  {
+    "pdb_id": "1BC2",
+    "chain": "A",
+    "catalytic_residues": [
+      86,
+      88,
+      90,
+      149,
+      180
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BC2.pdb"
+  },
+  {
+    "pdb_id": "1BD3",
+    "chain": "A",
+    "catalytic_residues": [
+      136,
+      140,
+      234,
+      237
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BD3.pdb"
+  },
+  {
+    "pdb_id": "1BF2",
+    "chain": "A",
+    "catalytic_residues": [
+      128,
+      229,
+      230,
+      232,
+      259,
+      375,
+      435,
+      510
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BF2.pdb"
+  },
+  {
+    "pdb_id": "1BG0",
+    "chain": "A",
+    "catalytic_residues": [
+      125,
+      224,
+      228,
+      270,
+      272,
+      279,
+      308,
+      313
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BG0.pdb"
+  },
+  {
+    "pdb_id": "1BH2",
+    "chain": "A",
+    "catalytic_residues": [
+      12,
+      17,
+      147,
+      169,
+      173
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BH2.pdb"
+  },
+  {
+    "pdb_id": "1BHG",
+    "chain": "A",
+    "catalytic_residues": [
+      187,
+      431,
+      484,
+      520
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BHG.pdb"
+  },
+  {
+    "pdb_id": "1BIB",
+    "chain": "A",
+    "catalytic_residues": [
+      118,
+      183,
+      317
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BIB.pdb"
+  },
+  {
+    "pdb_id": "1BIX",
+    "chain": "A",
+    "catalytic_residues": [
+      39,
+      65,
+      140,
+      179,
+      181,
+      252,
+      277,
+      278
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BIX.pdb"
+  },
+  {
+    "pdb_id": "1BJO",
+    "chain": "A",
+    "catalytic_residues": [
+      100,
+      172,
+      196
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BJO.pdb"
+  },
+  {
+    "pdb_id": "1BJP",
+    "chain": "A",
+    "catalytic_residues": [
+      1,
+      39,
+      50,
+      61
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BJP.pdb"
+  },
+  {
+    "pdb_id": "1BMF",
+    "chain": "C",
+    "catalytic_residues": [
+      166,
+      192,
+      193,
+      373
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BMF.pdb"
+  },
+  {
+    "pdb_id": "1BMT",
+    "chain": "A",
+    "catalytic_residues": [
+      107,
+      109,
+      160
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BMT.pdb"
+  },
+  {
+    "pdb_id": "1BOL",
+    "chain": "A",
+    "catalytic_residues": [
+      46,
+      49,
+      57,
+      105,
+      108,
+      109
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BOL.pdb"
+  },
+  {
+    "pdb_id": "1BOO",
+    "chain": "A",
+    "catalytic_residues": [
+      40,
+      41,
+      83
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BOO.pdb"
+  },
+  {
+    "pdb_id": "1BOU",
+    "chain": "B",
+    "catalytic_residues": [
+      12,
+      61,
+      195,
+      242
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BOU.pdb"
+  },
+  {
+    "pdb_id": "1BQC",
+    "chain": "A",
+    "catalytic_residues": [
+      50,
+      127,
+      128,
+      196,
+      198,
+      225,
+      254
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BQC.pdb"
+  },
+  {
+    "pdb_id": "1BRM",
+    "chain": "A",
+    "catalytic_residues": [
+      135,
+      162,
+      267,
+      274
+    ],
+    "n_catalytic": 4,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BRM.pdb"
+  },
+  {
+    "pdb_id": "1BRW",
+    "chain": "A",
+    "catalytic_residues": [
+      82,
+      161,
+      168,
+      183,
+      187
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BRW.pdb"
+  },
+  {
+    "pdb_id": "1BS0",
+    "chain": "A",
+    "catalytic_residues": [
+      47,
+      133,
+      175,
+      179,
+      204,
+      207,
+      236
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BS0.pdb"
+  },
+  {
+    "pdb_id": "1BS1",
+    "chain": "A",
+    "catalytic_residues": [
+      11,
+      12,
+      15,
+      16,
+      37,
+      41,
+      54,
+      115
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BS1.pdb"
+  },
+  {
+    "pdb_id": "1BS9",
+    "chain": "A",
+    "catalytic_residues": [
+      13,
+      90,
+      91,
+      175,
+      187
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BS9.pdb"
+  },
+  {
+    "pdb_id": "1BSZ",
+    "chain": "C",
+    "catalytic_residues": [
+      45,
+      50,
+      90,
+      91,
+      132,
+      133,
+      136
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BSZ.pdb"
+  },
+  {
+    "pdb_id": "1BT3",
+    "chain": "A",
+    "catalytic_residues": [
+      88,
+      109,
+      118,
+      240,
+      244,
+      261,
+      274
+    ],
+    "n_catalytic": 7,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BT3.pdb"
+  },
+  {
+    "pdb_id": "1BTL",
+    "chain": "A",
+    "catalytic_residues": [
+      45,
+      48,
+      105,
+      141,
+      209,
+      212
+    ],
+    "n_catalytic": 6,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BTL.pdb"
+  },
+  {
+    "pdb_id": "1BU7",
+    "chain": "B",
+    "catalytic_residues": [
+      268,
+      393,
+      400
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BU7.pdb"
+  },
+  {
+    "pdb_id": "1BVV",
+    "chain": "A",
+    "catalytic_residues": [
+      35,
+      69,
+      78,
+      80,
+      172
+    ],
+    "n_catalytic": 5,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BVV.pdb"
+  },
+  {
+    "pdb_id": "1BVZ",
+    "chain": "A",
+    "catalytic_residues": [
+      325,
+      354,
+      421
+    ],
+    "n_catalytic": 3,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BVZ.pdb"
+  },
+  {
+    "pdb_id": "1BWD",
+    "chain": "A",
+    "catalytic_residues": [
+      9,
+      108,
+      179,
+      227,
+      229,
+      286,
+      331,
+      332
+    ],
+    "n_catalytic": 8,
+    "pdb_path": "/mnt/h/eazyclaw/saved/IFF paper strategy/week1_output/pdbs/1BWD.pdb"
+  }
+]
